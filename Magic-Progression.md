@@ -1,5 +1,5 @@
 "Machines":
-Mana Furnace
-Mana Pool
-Mana Infuser
-Mana Collector
+* Mana Furnace
+* Mana Pool
+* Mana Infuser
+* Mana Collector
